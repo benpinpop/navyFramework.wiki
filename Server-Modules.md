@@ -1,5 +1,3 @@
-# **Server Modules**
-
 As the structure goes, there are modules within the server, run by a single script called Run. This script loops through all modules, requiring them and triggering the .Run() function. This initalizes all modules. Pretty self explanatory. 
 
 

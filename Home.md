@@ -1,4 +1,4 @@
-# This is the home page of the documentation, this here lists any modules with any information.
+This is the home page of the documentation, this is a list of all modules within the framework.
 
 ## [Server Modules](https://github.com/benpinpop/navyFramework/wiki/Server-Modules)
 

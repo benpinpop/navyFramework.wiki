@@ -13,6 +13,10 @@ Initializes the script.
 
 Returns a table of group emblems of the divisions that they are in based off of the list in the overheadUi constants module.
 
+### .chatCheck( player (Player) )
+
+Internal function that checks whether the user is on an approved command team, and then creates a message connection if so. If a connection is already created then another one is not created. 
+
 ### .getOverheadInfo( player (Player) )
 
 Returns a saved array with two entries, "groupRank" and "divisions" or creates one, then returns one, saving it into a table within the module. The divisions entry is the result of the .fetchDivisions(player) function, and the groupRank entry is an uppercase version of their rank.

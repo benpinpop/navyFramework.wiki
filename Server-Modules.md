@@ -1,6 +1,6 @@
-# Functions
+# overheadFramework
 
-List of all overheadFramework functions and what they return, some provide examples of code usage.
+This module handles the overhead for all players. Provided below are a list of functions and what they return, with uses. 
 
 ## overheadFramework.Run()
 

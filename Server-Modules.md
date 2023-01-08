@@ -9,18 +9,34 @@ This module handles the overhead for all players. Provided below are a list of f
 
 Initializes the script.
 
+### .addOverhead( player (Player), character (Character) )
+
+Adds an overhead to the user provided. 
+
 ### .fetchDivisions( player (Player) )
 
 Returns a table of group emblems of the divisions that they are in based off of the list in the overheadUi constants module.
-
-### .chatCheck( player (Player) )
-
-Internal function that checks whether the user is on an approved command team, and then creates a message connection if so. If a connection is already created then another one is not created. 
 
 ### .getOverheadInfo( player (Player) )
 
 Returns a saved array with two entries, "groupRank" and "divisions" or creates one, then returns one, saving it into a table within the module. The divisions entry is the result of the .fetchDivisions(player) function, and the groupRank entry is an uppercase version of their rank.
 
-### .addOverhead( player (Player), character (Character) )
+### .checkChatConnection( player (Player) )
 
-Adds an overhead to the user provided. 
+Internal function that checks whether the user is on an approved command team, and then creates a message connection if so. If a connection is already created then another one is not created. 
+
+### .findOverhead( player (Player))
+
+Returns the overhead of the player instance. (If it exists)
+
+### .findPlayer( message (String))
+
+Returns a player instance from a partial string. (Not case sensitive)
+
+### .addStatus( player (Player), statusType (string))
+
+Adds an image icon to the list on the target player's overhead. If an instance with the same name already exists, it will return the function before adding the icon.
+
+### .removeStatuses(player (Player)
+
+Removes all instances within the user's overhead icons that are imageLabels

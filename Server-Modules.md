@@ -40,3 +40,22 @@ Adds an image icon to the list on the target player's overhead. If an instance w
 ### .removeStatuses(player (Player)
 
 Removes all instances within the user's overhead icons that are imageLabels
+
+
+## leaderstatsHandler
+
+This script handles the leaderstats. There are no external functions for you to use or modify statistics. It is done completely internally. 
+
+### .Run()
+
+Initializes the script.
+
+
+## autoTeamHandler
+
+This script handles the auto teaming. There are no external functions for you to use or modify statistics. It is done completely internally. 
+
+### .Run()
+
+Initializes the script.
+

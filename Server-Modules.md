@@ -11,7 +11,7 @@ Initializes the script.
 
 ### .addOverhead( player (Player), character (Character) )
 
-Adds an overhead to the user provided. 
+Adds an overhead to the user provided. This is the default function ran when the player.CharacterAdded event is fired.
 
 ### .fetchDivisions( player (Player) )
 
@@ -28,6 +28,10 @@ Internal function that checks whether the user is on an approved command team, a
 ### .findOverhead( player (Player))
 
 Returns the overhead of the player instance. (If it exists)
+
+```lua
+print("yes")
+```
 
 ### .findPlayer( message (String))
 

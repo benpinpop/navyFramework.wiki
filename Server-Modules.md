@@ -29,10 +29,6 @@ Internal function that checks whether the user is on an approved command team, a
 
 Returns the overhead of the player instance. (If it exists)
 
-```lua
-print("yes")
-```
-
 ### .findPlayer( message (String))
 
 Returns a player instance from a partial string. (Not case sensitive)
